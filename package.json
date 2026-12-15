@@ -52,7 +52,7 @@
     "wrangler": "^4.168.0"
   },
   "dependencies": {
-    "@doist/todoist-sdk": "^15.13.1",
+    "@doist/todoist-sdk": "^17.0.1",
     "tslib": "^2.9.1"
   },
   "overrides": {
