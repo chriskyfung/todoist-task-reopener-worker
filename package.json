@@ -35,8 +35,8 @@
     "node": ">=24.18.0"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "^1.9.2",
-    "@cloudflare/workers-types": "^5.20261125.1",
+    "@cloudflare/vitest-plugin": "^1.13.2",
+    "@cloudflare/workers-types": "^5.20261217.1",
     "@eslint/js": "^10.0.1",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
@@ -49,7 +49,7 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0",
     "vitest": "^4.1.2",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.176.2"
   },
   "dependencies": {
     "@doist/todoist-sdk": "^17.0.1",
